@@ -91,7 +91,6 @@ export default function HomePage() {
   const {
     apiBooks,
     loading,
-    error,
     search: fetchBooks,
     clearApiBooks,
   } = useGoogleBooks();
