@@ -1,0 +1,140 @@
+.add-layout {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.add-form {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 2rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text2);
+}
+
+.required {
+  color: var(--fav);
+  margin-left: 2px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.65rem 0.85rem;
+  border: 1.5px solid var(--border2);
+  border-radius: var(--r2);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-family: var(--ff-body);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--accent);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 110px;
+  line-height: 1.6;
+}
+
+.form-error {
+  font-size: 0.75rem;
+  color: var(--fav);
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.cover-preview-panel {
+  position: sticky;
+  top: 88px;
+}
+
+.preview-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text2);
+  margin-bottom: 0.65rem;
+}
+
+.cover-preview-img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: var(--r);
+  border: 1px solid var(--border);
+  display: block;
+  box-shadow: var(--shadow);
+}
+
+.cover-preview-placeholder {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background: var(--bg2);
+  border: 1.5px dashed var(--border2);
+  border-radius: var(--r);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  color: var(--text3);
+  text-align: center;
+  padding: 1rem;
+}
+.cover-preview-placeholder span {
+  font-size: 2.5rem;
+  opacity: 0.5;
+}
+.cover-preview-placeholder p {
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 780px) {
+  .add-layout {
+    grid-template-columns: 1fr;
+  }
+  .cover-preview-panel {
+    position: static;
+    max-width: 220px;
+  }
+}
+@media (max-width: 520px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .add-form {
+    padding: 1.25rem;
+  }
+}

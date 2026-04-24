@@ -1,0 +1,171 @@
+/* ── Grid card ── */
+.book-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+.book-card:hover {
+  box-shadow: var(--shadow2);
+  transform: translateY(-3px);
+}
+
+.book-cover {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  display: block;
+  background: var(--bg2);
+}
+
+.book-cover-placeholder {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background: linear-gradient(135deg, var(--accent-light), var(--bg2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+}
+
+.book-info {
+  padding: 0.85rem;
+}
+
+.book-title {
+  font-family: var(--ff-head);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-bottom: 0.25rem;
+  color: var(--text);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.book-author {
+  font-size: 0.78rem;
+  color: var(--text2);
+  margin-bottom: 0.45rem;
+}
+
+.book-genre {
+  display: inline-block;
+  padding: 0.18rem 0.55rem;
+  background: var(--accent-light);
+  color: var(--accent);
+  border-radius: 99px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+
+.fav-btn {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.fav-btn:hover {
+  background: rgba(0, 0, 0, 0.55);
+}
+.fav-btn.active {
+  background: var(--fav);
+}
+
+/* ── List item ── */
+.book-list-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+}
+.book-list-item:hover {
+  box-shadow: var(--shadow);
+}
+
+.book-list-thumb {
+  width: 62px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+  background: var(--bg2);
+}
+
+.book-list-thumb-ph {
+  width: 62px;
+  height: 90px;
+  background: var(--accent-light);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.book-list-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.book-list-title {
+  font-family: var(--ff-head);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+  color: var(--text);
+}
+
+.book-list-meta {
+  font-size: 0.8rem;
+  color: var(--text2);
+  margin-bottom: 0.35rem;
+}
+
+.book-list-desc {
+  font-size: 0.8rem;
+  color: var(--text2);
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.book-list-fav {
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text3);
+  transition: color 0.15s;
+  padding: 0.25rem;
+}
+.book-list-fav.active {
+  color: var(--fav);
+}

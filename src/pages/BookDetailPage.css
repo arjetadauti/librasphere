@@ -1,0 +1,146 @@
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text2);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.35rem 0;
+  margin-bottom: 2rem;
+  transition: color 0.15s;
+  font-family: var(--ff-body);
+}
+.back-btn:hover {
+  color: var(--accent);
+}
+
+.detail-page-body {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.detail-page-cover-wrap {
+  position: sticky;
+  top: 88px;
+}
+
+.detail-page-cover {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: var(--r);
+  box-shadow: var(--shadow2);
+  display: block;
+}
+
+.detail-page-cover-ph {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background: var(--accent-light);
+  border-radius: var(--r);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.detail-page-title {
+  font-family: var(--ff-head);
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.35rem;
+}
+
+.detail-page-author {
+  color: var(--text2);
+  font-size: 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.detail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  padding: 0.24rem 0.7rem;
+  border-radius: 99px;
+  font-size: 0.73rem;
+  font-weight: 600;
+}
+.badge-genre {
+  background: var(--accent-light);
+  color: var(--accent);
+}
+.badge-meta {
+  background: var(--bg2);
+  color: var(--text2);
+}
+.badge-user {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.detail-page-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: 1.25rem;
+}
+.detail-page-rating .stars {
+  font-size: 1.2rem;
+}
+.rating-max {
+  color: var(--text3);
+  font-size: 0.88rem;
+}
+
+.detail-page-desc {
+  font-size: 0.95rem;
+  color: var(--text2);
+  line-height: 1.75;
+  margin-bottom: 1.75rem;
+  max-width: 600px;
+}
+
+.detail-page-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn-fav-active {
+  background: var(--fav) !important;
+}
+.btn-fav-active:hover {
+  background: #c93030 !important;
+}
+
+.btn-danger {
+  color: var(--fav) !important;
+  border-color: var(--fav) !important;
+}
+.btn-danger:hover {
+  background: rgba(224, 64, 64, 0.08) !important;
+}
+
+@media (max-width: 700px) {
+  .detail-page-body {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .detail-page-cover-wrap {
+    position: static;
+    max-width: 220px;
+  }
+}
